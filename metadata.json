@@ -1,0 +1,8 @@
+{
+  "name": "Minimalist Daily Planner Maker",
+  "description": "Customize schedule hours, goals, meal blocks & print themes in a 100% vector daily planner printable.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
